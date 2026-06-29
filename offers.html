@@ -1,0 +1,70 @@
+<!-- offers.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Special offers and discounts on stationery at Shoinik Paper & Stationeries.">
+  <title>Offers - Shoinik Paper & Stationeries</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <div id="preloader" class="preloader"><div class="spinner-border text-primary"></div></div>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/images/logo.svg" width="45" height="45" class="me-2" alt="logo">
+        <span class="text-primary">Shoinik</span>&nbsp;<span class="text-secondary">Stationery</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-2"><button id="themeToggle" class="btn btn-outline-secondary btn-sm rounded-pill"><i class="bi bi-moon-fill"></i></button></li>
+          <li class="nav-item ms-2"><a href="order.html" class="btn btn-primary rounded-pill btn-sm position-relative"><i class="bi bi-cart3"></i> Cart <span id="cartCountBadge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="py-5">
+    <div class="container">
+      <h1 class="section-title text-center mb-4 animate-on-scroll slide-up">Special Offers</h1>
+      <div class="row g-4" id="offersContainer">
+        <!-- Offers injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4"><h5>Shoinik Paper & Stationeries</h5><p>সৈনিক পেপার এন্ড স্টেশনারিজ</p><p><i class="bi bi-geo-alt-fill me-2"></i>Bangladesh</p></div>
+        <div class="col-md-4 mb-4"><h5>Quick Links</h5><ul class="list-unstyled"><li><a href="index.html" class="text-white text-decoration-none">Home</a></li><li><a href="products.html" class="text-white text-decoration-none">Products</a></li></ul></div>
+        <div class="col-md-4 mb-4"><h5>Policies</h5><ul class="list-unstyled"><li><a href="privacy.html" class="text-white text-decoration-none">Privacy</a></li><li><a href="terms.html" class="text-white text-decoration-none">Terms</a></li></ul></div>
+      </div>
+      <hr class="border-light"><div class="text-center"><p class="mb-0">&copy; 2025 Shoinik Paper & Stationeries</p></div>
+    </div>
+  </footer>
+  <a href="https://wa.me/8801724389919" target="_blank" class="floating-whatsapp btn btn-success rounded-circle shadow-lg"><i class="bi bi-whatsapp fs-3"></i></a>
+  <button id="backToTop" class="btn btn-primary rounded-circle shadow-lg back-to-top"><i class="bi bi-arrow-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
